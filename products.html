@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bazario - Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Bazario</h1>
+        
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">All Products</a>
+        <a href="cart.html">Shopping Cart</a>
+        <a href="vendor.html">Become a Seller</a>
+        <a href="admin.html">Admin</a>
+    </nav>
+
+    <section class="shop-banner">
+        <h2>Explore Our Products</h2>
+        <p>Find quality products from your favourite local shops.</p>
+    </section>
+
+    <section>
+        <h2>All Products</h2>
+
+        <div class="shop-products">
+
+            <div class="shop-card">
+                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400" alt="Fresh vegetables">
+                <h3>Fresh Vegetables</h3>
+                <p>Category: Groceries</p>
+                <h3>₹80</h3>
+                <button onclick="addToCart('Fresh Vegetables', 80)">Add to Cart</button>
+            </div>
+
+            <div class="shop-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400" alt="Chocolate cake">
+                <h3>Chocolate Cake</h3>
+                <p>Category: Bakery</p>
+                <h3>₹450</h3>
+                <button onclick="addToCart('Chocolate Cake', 450)">Add to Cart</button>
+            </div>
+
+            <div class="shop-card">
+                <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=400" alt="Handmade vase">
+                <h3>Handmade Vase</h3>
+                <p>Category: Handmade</p>
+                <h3>₹250</h3>
+                <button onclick="addToCart('Handmade Vase', 250)">Add to Cart</button>
+            </div>
+
+            <div class="shop-card">
+                <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400" alt="Decorative lamp">
+                <h3>Decorative Lamp</h3>
+                <p>Category: Home Products</p>
+                <h3>₹550</h3>
+                <button onclick="addToCart('Decorative Lamp', 550)">Add to Cart</button>
+            </div>
+
+            <div class="shop-card">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=400" alt="Window curtains">
+                <h3>Window Curtains</h3>
+                <p>Category: Textiles & Clothing</p>
+                <h3>₹650</h3>
+                <button onclick="addToCart('Window Curtains', 650)">Add to Cart</button>
+            </div>
+
+            <div class="shop-card">
+                <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400" alt="Cotton clothing">
+                <h3>Cotton Fabric</h3>
+                <p>Category: Textiles & Clothing</p>
+                <h3>₹300</h3>
+                <button onclick="addToCart('Cotton Fabric', 300)">Add to Cart</button>
+            </div>
+
+            <div class="shop-card">
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400" alt="Clothing">
+                <h3>Casual Shirt</h3>
+                <p>Category: Textiles & Clothing</p>
+                <h3>₹500</h3>
+                <button onclick="addToCart('Casual Shirt', 500)">Add to Cart</button>
+            </div>
+
+            <div class="shop-card">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400" alt="Fresh bread">
+                <h3>Fresh Bread</h3>
+                <p>Category: Bakery</p>
+                <h3>₹60</h3>
+                <button onclick="addToCart('Fresh Bread', 60)">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Bazario | Supporting Local Businesses</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

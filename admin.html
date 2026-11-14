@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bazario - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <h1>Bazario</h1>
+        <p>Admin Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">All Products</a>
+        <a href="cart.html">Shopping Cart</a>
+        <a href="vendor.html">Become a Seller</a>
+        <a href="admin.html">Admin</a>
+    </nav>
+
+    <section class="admin-section">
+        <h2>Welcome, Admin!</h2>
+        <p>Manage your LocalKart marketplace here.</p>
+
+        <div class="admin-box">
+            <h3>Vendor Products</h3>
+            <p>Total Products: <span id="productCount">0</span></p>
+        </div>
+
+        <div class="admin-box">
+            <h3>Customer Orders</h3>
+            <p>Total Orders: <span id="orderCount">0</span></p>
+        </div>
+    </section>
+
+    <section class="admin-section">
+        <h2>Vendor Product List</h2>
+        <div id="adminProducts"></div>
+    </section>
+
+    <section class="admin-section">
+        <h2>Customer Order List</h2>
+        <div id="adminOrders"></div>
+    </section>
+
+    <footer>
+        <p>© 2026 Bazario | Supporting Local Businesses</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
